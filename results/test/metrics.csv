@@ -1,0 +1,17 @@
+Metric,Value
+Total Return (%),5.6334
+Annualized Return (%),2.5424
+Sharpe Ratio,0.8135
+Max Drawdown (%),-4.1109
+Win Rate (%),70.51
+Avg Trade Duration (bars),43.1
+Number of Trades,156.0
+Avg Trade PnL (%),0.066
+Best Trade (%),1.3465
+Worst Trade (%),-1.2178
+Years Backtested,2.18
+  Exit: Z-Score,132.0
+  Exit: Stop Loss,4.0
+  Exit: Take Profit,1.0
+  Exit: EOD Close,19.0
+  Exit: Flip,0.0

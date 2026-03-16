@@ -1,0 +1,9 @@
+Metric,Value
+pearson_correlation,0.999913
+spread_mean,-1.28606
+spread_std,120.220987
+spread_adf_stat,-17.945494
+spread_adf_pvalue,0.0
+spread_is_stationary,True
+half_life_bars,61.6
+intraday_mean_abs_deviation,74.2956
